@@ -10,7 +10,7 @@ I work with coding agents every day. Two questions keep coming up. How can one a
 
 ## Selected work
 
-### [AI Task Tracking ↗](https://github.com/altoption/ai-task-tracking)
+### [AI Task Tracking ↗](https://altoption.github.io/ai-task-tracking/)
 
 **Hand work from Claude Code to Codex without retelling the story.** Open an issue from the CLI, follow live sessions in your browser and answer a blocked agent’s question in the Mac or Windows app. Your reply puts the issue first the next time an agent asks what’s next. Agents share the history through MCP. You keep it locally as Markdown in Git.
 
@@ -20,7 +20,7 @@ I work with coding agents every day. Two questions keep coming up. How can one a
 
 The reducer can also return a list of actions to run. That means you can replay two submits and assert that the form asked for exactly one save. No DOM, no API mocks, no guessing which effect fired.
 
-### [BlurryVision ↗](https://github.com/altoption/blurryvision-app)
+### [BlurryVision ↗](https://altoption.github.io/blurryvision-app/)
 
 **Find what’s on across your IPTV sources in one search.** Preview the guide, hide categories from your phone and take your preferences from desktop to Fire TV or Android TV.
 
